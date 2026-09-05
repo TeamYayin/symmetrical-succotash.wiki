@@ -21,4 +21,7 @@ Welcome to the Yayin AI Lab developer wiki! This knowledge base is generated fro
 
 ### 💻 Developer Documentation
 * **[Getting Started](getting-started)**: Step-by-step instructions for setting up and running the project locally.
+* **[Architecture Overview](architecture-overview)**: Codebase structure, tech stack, and Next.js routing.
+* **[Component Library](component-library)**: Reference for reusable UI elements.
 * **[Content Management Guide](developer-content-guide)**: Technical guide on MDX frontmatter flags (e.g., `featured`, `archived`) used to manage the website's content.
+* **[Deployment Guide](deployment-guide)**: Instructions for hosting and CI/CD pipelines (Vercel).

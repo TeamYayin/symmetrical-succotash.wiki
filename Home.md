@@ -18,3 +18,7 @@ Welcome to the Yayin AI Lab developer wiki! This knowledge base is generated fro
 ### 🎨 Design & Implementation
 * **[Design & UX Direction](design-direction)**: Core user experience principles, layouts, and interaction patterns.
 * **[Design System](design-system)**: The source of truth for UI components, typography, colors, and reusable assets.
+
+### 💻 Developer Documentation
+* **[Getting Started](getting-started)**: Step-by-step instructions for setting up and running the project locally.
+* **[Content Management Guide](developer-content-guide)**: Technical guide on MDX frontmatter flags (e.g., `featured`, `archived`) used to manage the website's content.

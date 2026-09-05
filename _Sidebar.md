@@ -12,3 +12,7 @@
 ### Design & System
 * [Design & UX Direction](design-direction)
 * [Design System](design-system)
+
+### Developer Documentation
+* [Getting Started](getting-started)
+* [Content Management Guide](developer-content-guide)
